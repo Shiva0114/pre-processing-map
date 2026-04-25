@@ -1,0 +1,16 @@
+# UAV Coverage Analyzer – Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Geospatial / Map visualization
+folium>=0.15.0
+
+# UI framework
+streamlit>=1.30.0
